@@ -14,4 +14,4 @@ Go to common pages:
 
 [Company info & policies](pronoun.com)
 
-[How to Distribute](pronoun.com)
+[How to Distribute](https://pronoun.com/sign-up/)
